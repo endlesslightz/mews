@@ -1,0 +1,11 @@
+# SQLite runtime database (jangan menimpa data produksi)
+data/*.sqlite
+data/*.sqlite-shm
+data/*.sqlite-wal
+data/*.db
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
